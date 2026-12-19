@@ -1,0 +1,11 @@
+/node_modules/
+/vendor/
+/build/
+# Local copy extracted from the release ZIP
+/blocksprig/
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+npm-debug.log*
