@@ -1,4 +1,4 @@
-=== BlockSprig ===
+=== BlockSprig === 
 Contributors: kishand01
 Tags: blocks, gutenberg, testimonials, pricing table, faq
 Requires at least: 6.5
