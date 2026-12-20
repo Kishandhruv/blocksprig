@@ -44,9 +44,9 @@ Yes. Select the Latest Posts Grid block and choose a category in the sidebar. Yo
 Yes. Toggle "Output FAQ schema" off in the block settings, or disable it site-wide with:
 `add_filter( 'blocksprig_print_faq_schema', '__return_false' );`
 
-= Where is the source code? =
+= Can I use these blocks with any theme? =
 
-The uncompiled JavaScript and styles are in the plugin's `src/` folder. To rebuild them, run `npm install` and then `npm run build` (uses @wordpress/scripts).
+Yes. BlockSprig blocks are designed to work with standard WordPress block themes and classic themes that support the block editor.
 
 == Screenshots ==
 
